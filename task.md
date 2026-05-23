@@ -1,0 +1,9 @@
+- [x] Create interactive python cleanup script (`dev_cleaner.py`)
+  - [x] Implement command line argument parser
+  - [x] Implement directory scanning logic for `node_modules`, `build`, `dist`, `target`, `.gradle`, etc.
+  - [x] Implement logic to calculate and format sizes (e.g. KB, MB, GB)
+  - [x] Implement interactive deletion prompts and safety checks
+  - [x] Implement cache cleaning commands (npm, yarn, pnpm, Homebrew, Docker, Xcode, Go, Cargo, etc.)
+- [x] Create the disk space cleanup guide (`cleanup_guide.md`)
+- [x] Verify the python script and guides locally in the scratch directory
+- [x] Document findings and next steps in `walkthrough.md`
